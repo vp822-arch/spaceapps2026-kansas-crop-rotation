@@ -1,14 +1,14 @@
 # NASA POWER data-quality report
 
-Input rows: 38,259  |  districts: 9  |  dates 2015-04-01 to 2026-11-19
+Input rows: 38,322  |  districts: 9  |  dates 2015-04-01 to 2026-11-26
 
-- `-999` codes turned into blanks: 36
+- `-999` codes turned into blanks: 15
 - Duplicate rows removed: 0
 - Missing calendar days added back as blank rows: 0
-- Newest not-yet-filled days trimmed off: 27 (clean record ends 2026-11-16)
+- Newest not-yet-filled days trimmed off: 0 (clean record ends 2026-11-26)
 - Impossible values blanked: none
-- Short gaps (<= 3 days) filled by interpolation: ALLSKY_SFC_SW_DWN 9
-- Physical-consistency flags (gwetroot_flag = 1 means root-zone value is suspect): ks_south_central: root-zone wetness fell -0.07 in one day on 2026-10-01 during 16.0 mm of rain -> 47 days from then on flagged suspect
+- Short gaps (<= 3 days) filled by interpolation: ALLSKY_SFC_SW_DWN 15
+- Physical-consistency flags (gwetroot_flag = 1 means root-zone value is suspect): none
 
 ## Remaining blanks after cleaning (per variable)
 
@@ -28,12 +28,12 @@ Input rows: 38,259  |  districts: 9  |  dates 2015-04-01 to 2026-11-19
 
 | district | first day | last day | days | mean rain mm/day | mean T2M C | mean root-zone wetness |
 |---|---|---|---|---|---|---|
-| ks_central | 2015-04-01 | 2026-11-16 | 4248 | 2.18 | 14.2 | 0.44 |
-| ks_east_central | 2015-04-01 | 2026-11-16 | 4248 | 2.85 | 14.0 | 0.62 |
-| ks_north_central | 2015-04-01 | 2026-11-16 | 4248 | 2.12 | 13.5 | 0.43 |
-| ks_northeast | 2015-04-01 | 2026-11-16 | 4248 | 2.66 | 13.1 | 0.61 |
-| ks_northwest | 2015-04-01 | 2026-11-16 | 4248 | 1.52 | 13.2 | 0.39 |
-| ks_south_central | 2015-04-01 | 2026-11-16 | 4248 | 2.44 | 14.9 | 0.47 |
-| ks_southeast | 2015-04-01 | 2026-11-16 | 4248 | 3.03 | 15.0 | 0.63 |
-| ks_southwest | 2015-04-01 | 2026-11-16 | 4248 | 1.61 | 14.9 | 0.36 |
-| ks_west_central | 2015-04-01 | 2026-11-16 | 4248 | 1.61 | 14.1 | 0.39 |
+| ks_central | 2015-04-01 | 2026-11-26 | 4258 | 2.17 | 14.2 | 0.43 |
+| ks_east_central | 2015-04-01 | 2026-11-26 | 4258 | 2.85 | 14.0 | 0.62 |
+| ks_north_central | 2015-04-01 | 2026-11-26 | 4258 | 2.11 | 13.5 | 0.43 |
+| ks_northeast | 2015-04-01 | 2026-11-26 | 4258 | 2.67 | 13.1 | 0.61 |
+| ks_northwest | 2015-04-01 | 2026-11-26 | 4258 | 1.52 | 13.2 | 0.39 |
+| ks_south_central | 2015-04-01 | 2026-11-26 | 4258 | 2.45 | 14.9 | 0.47 |
+| ks_southeast | 2015-04-01 | 2026-11-26 | 4258 | 3.02 | 15.0 | 0.63 |
+| ks_southwest | 2015-04-01 | 2026-11-26 | 4258 | 1.61 | 14.9 | 0.36 |
+| ks_west_central | 2015-04-01 | 2026-11-26 | 4258 | 1.61 | 14.1 | 0.39 |
