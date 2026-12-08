@@ -1,6 +1,6 @@
 {
- "data_through": "2026-11-30",
- "generated": "2026-12-01 04:00 UTC",
+ "data_through": "2026-12-07",
+ "generated": "2026-12-08 03:04 UTC",
  "disclaimer": "Decision support from NASA POWER weather data (rain, water demand and heat stress; freeze risk was tested and not needed) and FAO crop methods, not a guarantee. Weather only (no prices, costs, soils or irrigation). Check with K-State Research and Extension before acting.",
  "rotation_glossary": {
   "C-Sb": "corn-soybean",
@@ -51,8 +51,8 @@
    "k_state_region": "east",
    "lat": 37.866,
    "lon": -95.277,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -282,7 +282,7 @@
    "lat": 39.52,
    "lon": -95.293,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -397,7 +397,7 @@
    "lat": 37.233,
    "lon": -98.6,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -526,7 +526,7 @@
    "lat": 38.431,
    "lon": -98.798,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -654,8 +654,8 @@
    "k_state_region": "east",
    "lat": 37.883,
    "lon": -94.836,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -770,7 +770,7 @@
    "lat": 39.805,
    "lon": -95.55,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -885,7 +885,7 @@
    "lat": 37.77,
    "lon": -96.914,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -1128,8 +1128,8 @@
    "k_state_region": "east",
    "lat": 37.075,
    "lon": -96.195,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -1243,8 +1243,8 @@
    "k_state_region": "east",
    "lat": 37.152,
    "lon": -94.779,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -1480,7 +1480,7 @@
    "lat": 37.221,
    "lon": -99.917,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -1601,7 +1601,7 @@
    "lat": 39.347,
    "lon": -97.132,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -1730,7 +1730,7 @@
    "lat": 39.481,
    "lon": -97.626,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -1974,7 +1974,7 @@
    "lat": 37.259,
    "lon": -99.31,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -2103,7 +2103,7 @@
    "lat": 37.291,
    "lon": -96.872,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -2231,8 +2231,8 @@
    "k_state_region": "east",
    "lat": 37.504,
    "lon": -94.797,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -2468,7 +2468,7 @@
    "lat": 38.866,
    "lon": -97.114,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -2597,7 +2597,7 @@
    "lat": 39.767,
    "lon": -95.11,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -2827,7 +2827,7 @@
    "lat": 37.912,
    "lon": -99.326,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -2955,8 +2955,8 @@
    "k_state_region": "east",
    "lat": 37.424,
    "lon": -96.203,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -3071,7 +3071,7 @@
    "lat": 38.844,
    "lon": -99.257,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -3200,7 +3200,7 @@
    "lat": 38.682,
    "lon": -98.302,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -3329,7 +3329,7 @@
    "lat": 37.959,
    "lon": -100.868,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -3450,7 +3450,7 @@
    "lat": 37.713,
    "lon": -99.831,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -3686,7 +3686,7 @@
    "lat": 39.087,
    "lon": -96.846,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -3801,7 +3801,7 @@
    "lat": 39.038,
    "lon": -100.439,
    "alert": "normal",
-   "drought_probability_now": 0.03,
+   "drought_probability_now": 0.02,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -4043,7 +4043,7 @@
    "lat": 37.579,
    "lon": -101.349,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -4164,7 +4164,7 @@
    "lat": 37.691,
    "lon": -100.434,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -4285,7 +4285,7 @@
    "lat": 38.496,
    "lon": -101.766,
    "alert": "normal",
-   "drought_probability_now": 0.03,
+   "drought_probability_now": 0.02,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -4405,8 +4405,8 @@
    "k_state_region": "east",
    "lat": 37.85,
    "lon": -96.152,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -4521,7 +4521,7 @@
    "lat": 37.98,
    "lon": -101.774,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -4642,7 +4642,7 @@
    "lat": 37.177,
    "lon": -98.009,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -4771,7 +4771,7 @@
    "lat": 38.047,
    "lon": -97.425,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -4900,7 +4900,7 @@
    "lat": 37.481,
    "lon": -100.895,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -5021,7 +5021,7 @@
    "lat": 38.091,
    "lon": -99.813,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -5142,7 +5142,7 @@
    "lat": 39.432,
    "lon": -95.763,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -5257,7 +5257,7 @@
    "lat": 39.233,
    "lon": -95.384,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -5372,7 +5372,7 @@
    "lat": 39.778,
    "lon": -98.178,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -5616,7 +5616,7 @@
    "lat": 37.972,
    "lon": -101.207,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -5737,7 +5737,7 @@
    "lat": 37.514,
    "lon": -98.169,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -5866,7 +5866,7 @@
    "lat": 37.591,
    "lon": -99.304,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -5994,8 +5994,8 @@
    "k_state_region": "east",
    "lat": 37.175,
    "lon": -95.272,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -6110,7 +6110,7 @@
    "lat": 38.52,
    "lon": -100.54,
    "alert": "normal",
-   "drought_probability_now": 0.03,
+   "drought_probability_now": 0.02,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -6231,7 +6231,7 @@
    "lat": 39.212,
    "lon": -94.993,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -6346,7 +6346,7 @@
    "lat": 39.075,
    "lon": -98.16,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -6826,7 +6826,7 @@
    "lat": 38.38,
    "lon": -97.104,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -6955,7 +6955,7 @@
    "lat": 39.825,
    "lon": -96.521,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -7070,7 +7070,7 @@
    "lat": 38.405,
    "lon": -97.642,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -7199,7 +7199,7 @@
    "lat": 37.302,
    "lon": -100.369,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -7435,7 +7435,7 @@
    "lat": 39.403,
    "lon": -98.278,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -7563,8 +7563,8 @@
    "k_state_region": "east",
    "lat": 37.155,
    "lon": -95.753,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -7794,7 +7794,7 @@
    "lat": 37.136,
    "lon": -101.749,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -7915,7 +7915,7 @@
    "lat": 39.795,
    "lon": -95.987,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -8029,8 +8029,8 @@
    "k_state_region": "east",
    "lat": 37.567,
    "lon": -95.309,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -8145,7 +8145,7 @@
    "lat": 38.553,
    "lon": -99.949,
    "alert": "normal",
-   "drought_probability_now": 0.03,
+   "drought_probability_now": 0.02,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -8502,7 +8502,7 @@
    "lat": 39.424,
    "lon": -98.773,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -8631,7 +8631,7 @@
    "lat": 39.104,
    "lon": -97.719,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -8760,7 +8760,7 @@
    "lat": 38.171,
    "lon": -99.318,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -8889,7 +8889,7 @@
    "lat": 39.765,
    "lon": -99.365,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -9018,7 +9018,7 @@
    "lat": 39.34,
    "lon": -96.286,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -9133,7 +9133,7 @@
    "lat": 37.639,
    "lon": -98.776,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -9383,7 +9383,7 @@
    "lat": 37.972,
    "lon": -98.056,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -9512,7 +9512,7 @@
    "lat": 39.84,
    "lon": -97.628,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -9641,7 +9641,7 @@
    "lat": 38.356,
    "lon": -98.258,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -9770,7 +9770,7 @@
    "lat": 39.276,
    "lon": -96.707,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -9885,7 +9885,7 @@
    "lat": 39.338,
    "lon": -99.366,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -10014,7 +10014,7 @@
    "lat": 38.527,
    "lon": -99.328,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -10143,7 +10143,7 @@
    "lat": 38.974,
    "lon": -98.758,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -10272,7 +10272,7 @@
    "lat": 38.769,
    "lon": -97.636,
    "alert": "normal",
-   "drought_probability_now": 0.05,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -10401,7 +10401,7 @@
    "lat": 38.482,
    "lon": -100.906,
    "alert": "normal",
-   "drought_probability_now": 0.03,
+   "drought_probability_now": 0.02,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -10522,7 +10522,7 @@
    "lat": 37.694,
    "lon": -97.383,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -10651,7 +10651,7 @@
    "lat": 37.09,
    "lon": -100.856,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -11129,7 +11129,7 @@
    "lat": 39.743,
    "lon": -98.844,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -11258,7 +11258,7 @@
    "lat": 38.012,
    "lon": -98.735,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -11387,7 +11387,7 @@
    "lat": 37.557,
    "lon": -101.815,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -11508,7 +11508,7 @@
    "lat": 37.243,
    "lon": -101.289,
    "alert": "normal",
-   "drought_probability_now": 0.07,
+   "drought_probability_now": 0.06,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -11629,7 +11629,7 @@
    "lat": 37.271,
    "lon": -97.478,
    "alert": "warning",
-   "drought_probability_now": 0.57,
+   "drought_probability_now": 0.65,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -11879,7 +11879,7 @@
    "lat": 39.007,
    "lon": -99.899,
    "alert": "normal",
-   "drought_probability_now": 0.03,
+   "drought_probability_now": 0.02,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -12115,7 +12115,7 @@
    "lat": 38.875,
    "lon": -101.756,
    "alert": "normal",
-   "drought_probability_now": 0.03,
+   "drought_probability_now": 0.02,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -12236,7 +12236,7 @@
    "lat": 39.79,
    "lon": -97.094,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -12365,7 +12365,7 @@
    "lat": 38.493,
    "lon": -101.286,
    "alert": "normal",
-   "drought_probability_now": 0.03,
+   "drought_probability_now": 0.02,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
@@ -12485,8 +12485,8 @@
    "k_state_region": "east",
    "lat": 37.566,
    "lon": -95.696,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -12600,8 +12600,8 @@
    "k_state_region": "east",
    "lat": 37.891,
    "lon": -95.688,
-   "alert": "watch",
-   "drought_probability_now": 0.48,
+   "alert": "warning",
+   "drought_probability_now": 0.51,
    "rootzone_pct_now": null,
    "basis": "dry-year water (district on watch/warning)",
    "rotations": [
@@ -12716,7 +12716,7 @@
    "lat": 39.101,
    "lon": -94.708,
    "alert": "normal",
-   "drought_probability_now": 0.02,
+   "drought_probability_now": 0.03,
    "rootzone_pct_now": null,
    "basis": "normal-year water",
    "rotations": [
