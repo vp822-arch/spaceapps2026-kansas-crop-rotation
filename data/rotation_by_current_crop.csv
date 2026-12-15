@@ -26,11 +26,11 @@ ks_north_central,wheat,central,1.0,W-S-F (wheat-sorghum-fallow),50.0,0.604,norma
 ks_north_central,wheat,central,2.0,C-W-dSb (corn/wheat/double-crop soy),50.0,0.603,normal-year water,double-crop moved down: soil not above normal or drought alert on (K-State MF2908),2,Only 2 of the K-State rotations for central Kansas include winter wheat.
 ks_northeast,corn,east,1.0,C-Sb (corn-soybean),50.0,0.874,normal-year water,,2,Only 2 of the K-State rotations for eastern Kansas include corn.
 ks_northeast,corn,east,2.0,C-W-dSb (corn/wheat/double-crop soy),50.0,0.873,normal-year water,double-crop moved down: soil not above normal or drought alert on (K-State MF2908),2,Only 2 of the K-State rotations for eastern Kansas include corn.
-ks_northeast,sorghum,east,1.0,S-Sb (sorghum-soybean),100.0,0.938,normal-year water,,1,Only 1 of the K-State rotations for eastern Kansas includes grain sorghum.
-ks_northeast,soybean,east,1.0,S-Sb (sorghum-soybean),34.0,0.938,normal-year water,,3,
-ks_northeast,soybean,east,2.0,C-W-dSb (corn/wheat/double-crop soy),34.0,0.937,normal-year water,double-crop moved down: soil not above normal or drought alert on (K-State MF2908),3,
+ks_northeast,sorghum,east,1.0,S-Sb (sorghum-soybean),100.0,0.937,normal-year water,,1,Only 1 of the K-State rotations for eastern Kansas includes grain sorghum.
+ks_northeast,soybean,east,1.0,S-Sb (sorghum-soybean),34.0,0.937,normal-year water,,3,
+ks_northeast,soybean,east,2.0,C-W-dSb (corn/wheat/double-crop soy),34.0,0.936,normal-year water,double-crop moved down: soil not above normal or drought alert on (K-State MF2908),3,
 ks_northeast,soybean,east,3.0,C-Sb (corn-soybean),32.0,0.874,normal-year water,,3,
-ks_northeast,wheat,east,1.0,C-W-dSb (corn/wheat/double-crop soy),100.0,0.937,normal-year water,double-crop moved down: soil not above normal or drought alert on (K-State MF2908),1,Only 1 of the K-State rotations for eastern Kansas includes winter wheat.
+ks_northeast,wheat,east,1.0,C-W-dSb (corn/wheat/double-crop soy),100.0,0.936,normal-year water,double-crop moved down: soil not above normal or drought alert on (K-State MF2908),1,Only 1 of the K-State rotations for eastern Kansas includes winter wheat.
 ks_northwest,corn,west,1.0,W-C-F (wheat-corn-fallow),51.0,0.408,normal-year water,,2,Only 2 of the K-State rotations for western Kansas include corn.
 ks_northwest,corn,west,2.0,W-C-S-F (wheat-corn-sorghum-fallow),49.0,0.392,normal-year water,,2,Only 2 of the K-State rotations for western Kansas include corn.
 ks_northwest,sorghum,west,1.0,W-S-F (wheat-sorghum-fallow),40.0,0.494,normal-year water,,3,
@@ -49,13 +49,13 @@ ks_south_central,soybean,central,2.0,C-W-dSb (corn/wheat/double-crop soy),35.0,0
 ks_south_central,soybean,central,3.0,C-Sb (corn-soybean),30.0,0.65,dry-year water (district on watch/warning),,3,
 ks_south_central,wheat,central,1.0,W-S-F (wheat-sorghum-fallow),50.0,0.576,dry-year water (district on watch/warning),,2,Only 2 of the K-State rotations for central Kansas include winter wheat.
 ks_south_central,wheat,central,2.0,C-W-dSb (corn/wheat/double-crop soy),50.0,0.575,dry-year water (district on watch/warning),double-crop moved down: soil not above normal or drought alert on (K-State MF2908),2,Only 2 of the K-State rotations for central Kansas include winter wheat.
-ks_southeast,corn,east,1.0,C-Sb (corn-soybean),50.0,0.798,dry-year water (district on watch/warning),,2,Only 2 of the K-State rotations for eastern Kansas include corn.
-ks_southeast,corn,east,2.0,C-W-dSb (corn/wheat/double-crop soy),50.0,0.797,dry-year water (district on watch/warning),double-crop moved down: soil not above normal or drought alert on (K-State MF2908),2,Only 2 of the K-State rotations for eastern Kansas include corn.
-ks_southeast,sorghum,east,1.0,S-Sb (sorghum-soybean),100.0,0.835,dry-year water (district on watch/warning),,1,Only 1 of the K-State rotations for eastern Kansas includes grain sorghum.
-ks_southeast,soybean,east,1.0,S-Sb (sorghum-soybean),34.0,0.835,dry-year water (district on watch/warning),,3,
-ks_southeast,soybean,east,2.0,C-W-dSb (corn/wheat/double-crop soy),34.0,0.834,dry-year water (district on watch/warning),double-crop moved down: soil not above normal or drought alert on (K-State MF2908),3,
-ks_southeast,soybean,east,3.0,C-Sb (corn-soybean),32.0,0.798,dry-year water (district on watch/warning),,3,
-ks_southeast,wheat,east,1.0,C-W-dSb (corn/wheat/double-crop soy),100.0,0.834,dry-year water (district on watch/warning),double-crop moved down: soil not above normal or drought alert on (K-State MF2908),1,Only 1 of the K-State rotations for eastern Kansas includes winter wheat.
+ks_southeast,corn,east,1.0,C-Sb (corn-soybean),50.0,0.865,normal-year water,,2,Only 2 of the K-State rotations for eastern Kansas include corn.
+ks_southeast,corn,east,2.0,C-W-dSb (corn/wheat/double-crop soy),50.0,0.864,normal-year water,double-crop moved down: soil not above normal or drought alert on (K-State MF2908),2,Only 2 of the K-State rotations for eastern Kansas include corn.
+ks_southeast,sorghum,east,1.0,S-Sb (sorghum-soybean),100.0,0.918,normal-year water,,1,Only 1 of the K-State rotations for eastern Kansas includes grain sorghum.
+ks_southeast,soybean,east,1.0,S-Sb (sorghum-soybean),34.0,0.918,normal-year water,,3,
+ks_southeast,soybean,east,2.0,C-W-dSb (corn/wheat/double-crop soy),34.0,0.917,normal-year water,double-crop moved down: soil not above normal or drought alert on (K-State MF2908),3,
+ks_southeast,soybean,east,3.0,C-Sb (corn-soybean),32.0,0.865,normal-year water,,3,
+ks_southeast,wheat,east,1.0,C-W-dSb (corn/wheat/double-crop soy),100.0,0.917,normal-year water,double-crop moved down: soil not above normal or drought alert on (K-State MF2908),1,Only 1 of the K-State rotations for eastern Kansas includes winter wheat.
 ks_southwest,corn,west,1.0,W-C-F (wheat-corn-fallow),51.0,0.396,normal-year water,,2,Only 2 of the K-State rotations for western Kansas include corn.
 ks_southwest,corn,west,2.0,W-C-S-F (wheat-corn-sorghum-fallow),49.0,0.378,normal-year water,,2,Only 2 of the K-State rotations for western Kansas include corn.
 ks_southwest,sorghum,west,1.0,W-S-F (wheat-sorghum-fallow),40.0,0.478,normal-year water,,3,

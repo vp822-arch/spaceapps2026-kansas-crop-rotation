@@ -2,25 +2,25 @@
 
 Target: district in drought (>= 50% area in USDM D1+) **29 days after the last day of input data** (about 4 weeks; target map = 5 weeks after the input week's Tuesday).
 Train: 2015-06-23 to 2022-12-27 (3537 district-weeks).
-Test: 2023-01-03 to 2026-10-27 (1800 district-weeks, never seen in training).
+Test: 2023-01-03 to 2026-11-03 (1809 district-weeks, never seen in training).
 
 ## All test weeks
 
 | method | hit rate | false alarm ratio | Brier (lower better) | AUC | droughts |
 |---|---|---|---|---|---|
-| persistence | 0.79 | 0.25 | 0.182 | 0.81 | 681 / 1800 |
-| climatology | 0.03 | 0.78 | 0.274 | 0.54 | 681 / 1800 |
-| logistic | 0.75 | 0.21 | 0.126 | 0.89 | 681 / 1800 |
-| gradient_boosting | 0.69 | 0.24 | 0.145 | 0.87 | 681 / 1800 |
+| persistence | 0.79 | 0.25 | 0.181 | 0.81 | 681 / 1809 |
+| climatology | 0.03 | 0.78 | 0.274 | 0.53 | 681 / 1809 |
+| logistic | 0.75 | 0.21 | 0.126 | 0.89 | 681 / 1809 |
+| gradient_boosting | 0.69 | 0.24 | 0.144 | 0.87 | 681 / 1809 |
 
 ## Onset only (not in drought now)
 
 | method | hit rate | false alarm ratio | Brier (lower better) | AUC | droughts |
 |---|---|---|---|---|---|
-| persistence | 0.00 | nan | 0.134 | 0.50 | 145 / 1081 |
-| climatology | 0.03 | 0.94 | 0.149 | 0.58 | 145 / 1081 |
-| logistic | 0.17 | 0.48 | 0.104 | 0.78 | 145 / 1081 |
-| gradient_boosting | 0.13 | 0.67 | 0.113 | 0.76 | 145 / 1081 |
+| persistence | 0.00 | nan | 0.133 | 0.50 | 145 / 1090 |
+| climatology | 0.03 | 0.94 | 0.149 | 0.58 | 145 / 1090 |
+| logistic | 0.17 | 0.47 | 0.103 | 0.78 | 145 / 1090 |
+| gradient_boosting | 0.13 | 0.66 | 0.113 | 0.76 | 145 / 1090 |
 
 ## What drives the logistic model (standardized coefficients; negative = wetter lowers risk)
 
@@ -36,26 +36,26 @@ Test: 2023-01-03 to 2026-10-27 (1800 district-weeks, never seen in training).
 - T2M_MAX_z: +0.03
 
 Notes: hit rate and false alarm ratio use a 50 % probability cut-off. Persistence cannot warn of onsets by definition (it scores 0 there). POWER soil wetness is MERRA-2 model output at ~55 km; SMAP will be added when the AppEEARS download finishes.
-Backup model without root-zone wetness (used when it is flagged suspect): test Brier 0.127, AUC 0.89
+Backup model without root-zone wetness (used when it is flagged suspect): test Brier 0.126, AUC 0.89
 
 ## Ablation: what happens without the NASA data (logistic model, test years)
 
 | inputs | Brier all | AUC all | Brier onset | AUC onset |
 |---|---|---|---|---|
-| all inputs | 0.126 | 0.89 | 0.104 | 0.78 |
-| without NASA data (USDM now + season only) | 0.142 | 0.85 | 0.125 | 0.58 |
-| NASA data only (no USDM now) | 0.165 | 0.83 | 0.100 | 0.83 |
-| without soil wetness (rain/temp kept) | 0.130 | 0.89 | 0.106 | 0.77 |
+| all inputs | 0.126 | 0.89 | 0.103 | 0.78 |
+| without NASA data (USDM now + season only) | 0.142 | 0.85 | 0.124 | 0.57 |
+| NASA data only (no USDM now) | 0.164 | 0.83 | 0.099 | 0.83 |
+| without soil wetness (rain/temp kept) | 0.130 | 0.89 | 0.105 | 0.77 |
 
 ## Onset warnings at different cut-offs (logistic, all inputs, test years)
 
 | warn if probability >= | hit rate | false alarm ratio | warnings issued |
 |---|---|---|---|
-| 0.50 | 0.17 | 0.48 | 46 |
+| 0.50 | 0.17 | 0.47 | 45 |
 | 0.40 | 0.26 | 0.57 | 89 |
 | 0.30 | 0.34 | 0.64 | 135 |
-| 0.20 | 0.48 | 0.67 | 210 |
-| 0.15 | 0.55 | 0.71 | 276 |
+| 0.20 | 0.48 | 0.67 | 211 |
+| 0.15 | 0.55 | 0.71 | 277 |
 
 ## Known limitations (found while checking the results)
 
